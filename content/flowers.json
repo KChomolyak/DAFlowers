@@ -1,5 +1,32 @@
 {
   "site": "david-austin-flowers",
   "photos": {},
-  "articles": []
+  "articles": [
+    {
+      "id": "60204672-0539-4130-b4ac-af91b81484e9",
+      "text": {
+        "de": {
+          "title": "Testartikel",
+          "body": "Dies ist der Text des Testartikels",
+          "excerpt": "Dies ist ein Testartikel"
+        },
+        "uk": {
+          "title": "Тестова стаття",
+          "body": "Це текст тестовоі статті",
+          "excerpt": "Це тестова стаття"
+        },
+        "ru": {
+          "title": "Тестовая статья",
+          "body": "Это текст тестовой статьи",
+          "excerpt": "Это тестовая статья"
+        },
+        "en": {
+          "title": "Test article",
+          "body": "This is the text of the test article",
+          "excerpt": "This is a test article"
+        }
+      },
+      "image": "./content/photos/article-60204672-0539-4130-b4ac-af91b81484e9.jpeg"
+    }
+  ]
 }
