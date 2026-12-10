@@ -1,5 +1,57 @@
 {
   "site": "david-austin-flowers",
   "photos": {},
-  "articles": []
+  "articles": [],
+  "gallery": [
+    {
+      "id": "small",
+      "description": "Herbststrauß mit Gartenrosen",
+      "image": "./content/photos/gallery-small.webp"
+    },
+    {
+      "id": "middle",
+      "description": "Pfingstrosen und Hortensien in der Box",
+      "image": "./content/photos/gallery-middle.webp"
+    },
+    {
+      "id": "large",
+      "description": "Tulpen mit dunkelblauem Lisianthus",
+      "image": "./content/photos/gallery-large.webp"
+    },
+    {
+      "id": "hydrangea",
+      "description": "Rosa Hortensie und Eukalyptus",
+      "image": "./content/photos/gallery-hydrangea.webp"
+    },
+    {
+      "id": "calla",
+      "description": "Callas, Rosen und Tulpen",
+      "image": "./content/photos/gallery-calla.webp"
+    },
+    {
+      "id": "orchid",
+      "description": "Cremefarbene Rosen und Orchideen",
+      "image": "./content/photos/gallery-orchid.webp"
+    },
+    {
+      "id": "iris",
+      "description": "Iris und Orchideen in der Box",
+      "image": "./content/photos/gallery-iris.webp"
+    },
+    {
+      "id": "protea",
+      "description": "Strauß mit Königsprotea",
+      "image": "./content/photos/gallery-protea.webp"
+    },
+    {
+      "id": "florist",
+      "description": "Die Floristin stellt zusammen",
+      "image": "./content/photos/gallery-florist.webp"
+    },
+    {
+      "id": "ebf91bc0-156f-489c-b937-4c9cde6e8216",
+      "description": "",
+      "image": "./content/photos/gallery-ebf91bc0-156f-489c-b937-4c9cde6e8216.webp"
+    }
+  ]
 }
